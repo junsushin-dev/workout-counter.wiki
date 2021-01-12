@@ -30,18 +30,28 @@
 
 ```json
 {
-  "workouts": [
-    {
-      "name": "Push-ups",
-      "target": 100,
-      "done": 0,
-    },
-    {
-      "name": "Pull-ups",
-      "target": 100,
-      "done": 15,
-    },
-  ]
+    "workouts": [
+        {
+            "id": 5,
+            "exercise": {
+                "id": 1,
+                "name": "Push-ups",
+                "count": 100
+            },
+            "done": 10,
+            "date": "2021-01-12"
+        },
+        {
+            "id": 6,
+            "exercise": {
+                "id": 2,
+                "name": "Pull-ups",
+                "count": 50
+            },
+            "done": 0,
+            "date": "2021-01-12"
+        }
+    ]
 }
 ```
 </details>
@@ -51,8 +61,9 @@
 
 ```json
 {
+  "date": "2021-01-12",
   "name": "Push-ups",
-  "done": 20,
+  "done": 20
 }
 ```
 </details>
